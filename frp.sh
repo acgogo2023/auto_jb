@@ -15,7 +15,7 @@ NC='\033[0m'
 
 # ============ 全局变量定义 ============
 SCRIPT_VERSION="2.3.4"
-DEFAULT_VERSION="0.72.0"
+DEFAULT_VERSION="0.72.1"
 CURRENT_DIR=$(pwd)
 FRP_BASE_DIR="/opt/frp"
 VERSION_FILE="$FRP_BASE_DIR/.frp_version"
